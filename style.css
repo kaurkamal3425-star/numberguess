@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding: 10px;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container{
+    background:white;
+    width: 100%;
+    max-width: 500px;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+input[type="number"] {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 250px;
+    padding: 12px;
+
+    font-size: 18px;
+    text-align: center;
+
+    border: 1px solid #555;
+    border-style: solid;
+    border-radius: 4px;
+    background-color: white;
+    box-shadow: none;
+    outline: none;
+}
+
+input[type="number"]:focus {
+    border: 2px solid #333;
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+#result{
+    margin-top:20px;
+    font-size: 22px;
+    overflow-wrap: anywhere;
+}
+
+#attempt{
+    font-size:20px;
+    font-weight:bold;
+    margin-top: 15px;
+}
+
+/* SMALL PHONES */
+@media (max-width: 360px) {
+
+    .container {
+        padding: 15px 12px;
+    }
+
+    h1 {
+        font-size: 23px;
+        margin-bottom: 12px;
+    }
+
+    p {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
+    #result {
+        font-size: 17px;
+        margin-top: 12px;
+    }
+
+    #attempt {
+        font-size: 16px;
+        margin-top: 10px;
+    }
+}
+
+/* NORMAL AND LARGE PHONES */
+@media (min-width: 361px) and (max-width: 600px) {
+
+    .container {
+        padding: 18px;
+    }
+
+    #result {
+        margin-top: 12px;
+}
+
+    #attempt {
+        margin-top: 10px;
+    }
+}
+
+/* TABLETS */
+@media (min-width: 601px) and (max-width: 900px) {
+
+    .container {
+        max-width: 550px;
+        padding: 40px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+
+    p {
+        font-size: 20px;
+    }
+}
+
+/* LAPTOPS AND DESKTOPS */
+@media (min-width: 901px) {
+
+    .container {
+        max-width: 550px;
+        padding: 45px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    p {
+        font-size: 20px;
+    }
+
+    button:hover {
+        background-color: #333;
+        color: white;
+    }
+}
+
